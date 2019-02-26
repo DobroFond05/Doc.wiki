@@ -2,4 +2,4 @@
 
 * [[Решения задач]]
 
- [[README.md]]
+ [[Doc/README.md]]
